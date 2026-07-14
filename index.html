@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Sheet</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="shortcut icon" href="./arcologo.ico" type="image/x-icon">
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.12.1/html2pdf.bundle.min.js"
+      integrity="sha512-D25Z8/1q2z65ZpJ3NzY6XiPZfwjhbv34OTQHDIZd+KPK+uWCovGt+fMkSzW8ArzCMFUgZt6Cdu7qoXNuy6a2GA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+</head>
+<body>
+    <main id="document">
+        <div class="main-container">
+            <!-- 1st Section start -->
+            <section class="sheet-name border">
+                <H1>ARCE POLYMERS PVT LTD</H1>
+                <h2>PROCESS SPECIFICATION SHEET</h2>
+                <div class="thermoplastic">
+                    <span>Thermoplastic Injection</span>
+                    <span>P&M-F 003</span>
+                </div>
+            </section>
+            <!-- 1st section end -->
+
+            <!--  2nd Section start-->
+            <section class="name-container">
+                <div class="part-name">
+                    <form>
+                        <div class="form-row">
+                            <label for="partNo">Part No :</label>
+                            <input type="text" id="partNo">
+                        </div>
+                        <div class="form-row">
+                            <label for="partName">Part Name :</label>
+                            <input type="text" id="partName" >
+                        </div>
+                        <div class="form-row">
+                            <label for="toolNo">Tool No :</label>
+                            <input type="text" id="toolNo" >
+                        </div>
+                        <div class="form-row">
+                            <label for="date">Date :</label>
+                            <input type="date" id="date">
+                        </div>
+                    </form>
+                </div>
+                <div class="machine">
+                    <form>
+                        <div class="form-row">
+                            <label for="machine">Machine :</label>
+                            <input type="text" id="machine" >
+                        </div>
+                        <div class="form-row">
+                            <label for="nozzle-dia">Nozzle Dia :</label>
+                            <input type="text" id="nozzle-dia" >
+                        </div>
+                        <div class="form-row">
+                            <label for="tonnage">Tonnage :</label>
+                            <input type="text" id="tonnage" >
+                        </div>
+                        <div class="form-row">
+                            <label for="cavity-no">No of Cavity :</label>
+                            <input type="text" id="cavity-no" >
+                        </div>
+                    </form>
+                </div>
+            </section>
+            <!-- 2nd section end -->
+
+            <!-- 3rd Section start -->
+            <section class="rm-container">
+                <h3>Material</h3>
+                <div class="rm-container-child">
+                    <div class="rm-name">
+                    <label for="rm-grade">Material Grade :</label>
+                    <input type="text" id="rm-grade">
+                    </div>
+                    <div class="material-specification">
+                        <div class="table-one">
+                            <div class="design">
+                                <label for="PreDry">Pre Drying :</label>
+                                <input type="text" id="PreDry">
+                            </div>
+                            <div class="design">
+                                <label for="shot">Shot Wt. :</label>
+                                <input type="number" id="shot">
+                            </div>
+                            <div class="design">
+                                <label for="color">Color :</label>
+                                <input type="text" id="color">
+                            </div>
+                        </div>
+                        <div class="table-two">
+                            <div class="design">
+                                <label for="yes">YES/NO :</label>
+                                <input type="text" id="yes">
+                            </div>
+                            <div class="design">
+                                <label for="runner">Runner Wt. :</label>
+                                <input type="number" id="runner">
+                            </div>
+                            <div class="design">
+                                <label for="mb">M.B % :</label>
+                                <input type="text" id="mb">
+                            </div>
+                        </div>
+                        <div class="table-three">
+                            <div class="design">
+                                <label for="temp">Temp( °C ) :</label>
+                                <input type="number" id="temp">
+                            </div>
+                            <div class="design">
+                                <label for="comp">Comp Wt. :</label>
+                                <input type="number" id="comp">
+                            </div>
+                            <div class="design">
+                                <label for="additive">Additive :</label>
+                                <input type="text" id="additive">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 3rd section end -->
+
+            <!-- 4th Section start -->
+            <section class="temp-container">
+                <h3>Temperature (°C)</h3>
+                <div class="temperature">
+                    <div class="temp-container-child">
+                        <div class="barrel-temp">
+                            <div class="temp-heading">
+                                <h4>Barrel Temp</h4>
+                            </div>
+                            <div class="barrel-temp-container">
+                                <div class="barrel-temp-design">
+                                    <label for="nozzle">Nozzle :</label>
+                                    <input type="number" id="nozzle">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="zone1">Zone 1 :</label>
+                                    <input type="number" id="zone1">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="zone2">Zone 2 :</label>
+                                    <input type="number" id="zone2">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="zone3">Zone 3 :</label>
+                                    <input type="number" id="zone3">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="zone4">Zone 4 :</label>
+                                    <input type="number" id="zone4">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mould-temp">
+                            <div class="temp-heading">
+                                <h4>Mould Temp</h4>
+                            </div>
+                            <div>
+                                <div class="barrel-temp-design">
+                                    <label for="cavity">Cavity :</label>
+                                    <input type="number" id="cavity">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="core">Core :</label>
+                                    <input type="number" id="core">
+                                </div>
+                                <div class="barrel-temp-design">
+                                    <label for="slider">Slider :</label>
+                                    <input type="number" id="slider">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hotrunner-temp">
+                        <div class="temp-heading">
+                            <h4>Hot-runner Temp</h4>
+                        </div>
+                        <div class="hot-runner">
+                            <div class="hot-runner-box">
+                                <div class="hotrunner-zone">
+                                    <label for="zone-one">Zone 1 :</label>
+                                    <input type="number" id="zone-one">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-two">Zone 2 :</label>
+                                    <input type="number" id="zone-two">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-three">Zone 3 :</label>
+                                    <input type="number" id="zone-three">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-four">Zone 4 :</label>
+                                    <input type="number" id="zone-four">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-five">Zone 5 :</label>
+                                    <input type="number" id="zone-five">
+                                </div>
+                            </div>
+                            <div class="hot-runner-box-two">
+                                <div class="hotrunner-zone">
+                                    <label for="zone-six">Zone 6 :</label>
+                                    <input type="number" id="zone-six">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-seven">Zone 7 :</label>
+                                    <input type="number" id="zone-seven">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-eight">Zone 8 :</label>
+                                    <input type="number" id="zone-eight">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-nine">Zone 9 :</label>
+                                    <input type="number" id="zone-nine">
+                                </div>
+                                <div class="hotrunner-zone">
+                                    <label for="zone-ten">Zone 10 :</label>
+                                    <input type="number" id="zone-ten">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 4th Section end -->
+
+            <!-- 5th Section start -->
+            <section class="inj-hld-container">
+                <div class="inj-container">
+                    <div class="heading">
+                        <h4>Injection Profile</h4>
+                    </div>
+                    <div class="injection-profile">
+                        <div class="value">
+                            <label for="pressure">Pressure (±5 Bar)</label>
+                            <input type="number" id="pressure">
+                            <input type="number" id="pressure2">
+                            <input type="number" id="pressure3">
+                        </div>
+                        <div class="value">
+                            <label for="speed">Speed (±5 %)</label>
+                            <input type="number" id="speed">
+                            <input type="number" id="speed2">
+                            <input type="number" id="speed3">
+                        </div>
+                        <div class="value">
+                            <label for="position">Position (±5 mm)</label>
+                            <input type="number" id="position">
+                            <input type="number" id="position2">
+                            <input type="number" id="position3">
+                        </div>
+                        <div class="value">
+                            <label for="time">Time (±4 sec)</label>
+                            <input type="number" id="time">
+                            <input type="number" id="time2">
+                            <input type="number" id="time3">
+                        </div>
+                    </div>
+                </div>
+                <div class="hld-container">
+                    <div class="heading">
+                        <h4>Holding Profile</h4>
+                    </div>
+                    <div class="hold-profile">
+                        <div class="value">
+                            <label for="hld-pressure">Pressure (±5 Bar)</label>
+                            <input type="number" id="hld-pressure">
+                            <input type="number" id="hld-pressure2">
+                            <input type="number" id="hld-pressure3">
+                        </div>
+                        <div class="value">
+                            <label for="hld-speed">Speed (±5 %)</label>
+                            <input type="number" id="hld-speed">
+                            <input type="number" id="hld-speed2">
+                            <input type="number" id="hld-speed3">
+                        </div>
+                        <div class="value">
+                            <label for="hld-time">Time (±4 sec)</label>
+                            <input type="number" id="hld-time">
+                            <input type="number" id="hld-time2">
+                            <input type="number" id="hld-time3">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 5th Section end -->
+
+            <!-- 6th Section Start -->
+             <section class="stroke-decompression">
+                <div class="peak-pressure">
+                    <span>Peak Inj Pressure :</span>
+                    <input type="text" id="peak-pressure">
+                </div>
+                <div class="str-decom-container">
+                    <div class="stroke">
+                        <div>
+                            <h4>Strokes</h4>
+                        </div>
+                        <div class="stroke-container">
+                            <div class="inner-stroke-container">
+                                <label for="shot-size">Shot Size (±5 mm) :</label>
+                                <label for="switch-over">Switch Over Position (±5 mm) :</label>
+                                <label for="melt-cushion">Melt Cushion (±2 mm) :</label>
+                            </div>
+                            <div class="stroke-input">
+                                <input type="number" id="shot-size">
+                                <input type="number" id="switch-over">
+                                <input type="number" id="melt-cushion">
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="decompression">
+                        <div>
+                            <h4>Decompression</h4>
+                        </div>
+                        <div class="decom-container">
+                            <div class="inner-decom-container">
+                                <label for="suck-back">Suck Back <span>Before</span><span>After</span> :</label>
+                                <label for="back-pressure">Back Pressure (±5 mm) :</label>
+                                <label for="screw-speed">Screw Speed (±5 mm) :</label>
+                            </div>
+                            <div class="decom-input">
+                                <input type="number" id="suck-back">
+                                <input type="number" id="back-pressure">
+                                <input type="number" id="screw-speed">
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+             </section>
+            <!-- 6th Section end -->
+
+            <!-- 7th Section Start -->
+             <section class="times-container">
+                <div class="heading">
+                    <h3>Times</h3>
+                </div>
+                <div class="time-container-box">
+                    <div class="time-container">
+                        <div class="inner-time-container">
+                            <label for="cooling-time">Cooling Time (±5 sec) :</label>
+                            <label for="cycle-time">Cycle Time (±5 sec) :</label>
+                            <label for="injection-time">Injection Time (±2 sec) :</label>
+                            <label for="dosing">Dosing Time (±2 sec) :</label>
+                        </div>
+                        <div class="time-input">
+                            <input type="number" id="cooling-time">
+                            <input type="number" id="cycle-time">
+                            <input type="number" id="injection-time">
+                            <input type="number" id="dosing">
+                        </div>
+                    </div>
+                    <div class="time-container-two">
+                        <div class="inner-time-container-two">
+                            <label for="open-time">Open Time (±2 sec) :</label>
+                            <label for="close-time">Close Time (±2 sec) :</label>
+                            <label for="demould">Demould Time (±2 sec) :</label>
+                            <label for="ejection">Ejection Time (±2 sec) :</label>
+                        </div>
+                        <div class="time-input">
+                            <input type="number" id="open-time">
+                            <input type="number" id="close-time">
+                            <input type="number" id="demould">
+                            <input type="number" id="ejection">
+                        </div>
+                    </div>
+                </div>
+             </section>
+            <!-- 7th Section end -->
+
+            <!-- last Section Start -->
+             <section class="remarks-container">
+                <div class="remarks">
+                    <label for="remark">Remarks :</label>
+                    <input type="area" id="remark">
+                     
+                </div>
+                <div class="appoval">
+                    <div class="prep">
+                        <label for="prepare">Prepared by :</label>
+                        <input type="text" id="prepare">
+                    </div>
+                    <div class="approv">
+                        <label for="approved">Approved by :</label>
+                        <input type="text" id="approved">
+                    </div>
+                </div>
+
+             </section>
+            <!-- last Section end -->
+        </div>
+    </main>
+
+    <div class="download">
+        <button id="btn">Download</button>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>

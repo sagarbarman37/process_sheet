@@ -1,0 +1,808 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif,serif;
+}
+
+#document {
+    padding: 10px 10px;
+    width: 100%;
+    max-width: 794px;
+    overflow: hidden;
+}
+
+.main-container {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid #000;
+}
+
+.sheet-name {
+    width: 100%;
+}
+.sheet-name h1, h2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #000;
+}
+.sheet-name h1 {
+    font-size: 24px;
+}
+.sheet-name h2 {
+    font-size: 18px;
+}
+
+.thermoplastic {
+    width: 100%;
+    padding: 4px 16px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #000;
+}
+.thermoplastic span {
+    font-size: 15px;
+}
+
+.name-container, .machine {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.name-container .part-name,
+.name-container .machine
+ {
+    width: 50%;
+    padding: 6px 10px;
+}
+
+.name-container .part-name {
+    border-right: 1px solid #000;
+}
+
+.name-container .part-name form, 
+.name-container .machine form 
+{
+    width: 100%;
+    padding: 0px 8px;
+}
+.name-container .part-name form .form-row,
+.name-container .machine form .form-row
+{
+    display: flex;
+    align-items: center;
+}
+.name-container .part-name form label,
+.name-container .machine form label,
+.design label
+
+{
+    min-width: 82px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+}
+.name-container .part-name form input,
+.name-container .machine form input
+{
+    flex: 1;
+    min-width: 0;
+    padding: 4px 8px;
+    border: 1px solid #000;
+    outline: none;
+    font-size: 15px;
+}
+.name-container .part-name form input[type="date"]{
+    width: 100%;
+}
+
+#partNo,
+#partName,
+#toolNo,
+#machine,
+#nozzle-dia,
+#tonnage {
+    border-bottom: none;
+}
+
+#partNo,
+#machine {
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+#date,
+#cavity-no {
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+/* Rm container start */
+
+.rm-container {
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.rm-container h3,
+.temp-container h3
+ {
+    border-bottom: 1px solid #000;
+    width: 100%;
+    padding: 2px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+.rm-container-child {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.rm-container-child .rm-name {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #000;
+    padding: 0px 16px;
+}
+
+.rm-name input{
+    width: 83%;
+    height: 100%;
+    padding: 6px 8px;
+    border: 0px solid #000;
+    border-radius: 4px;
+    outline: none;
+    font-size: 15px;
+    margin-left: 8px;
+}
+
+.rm-container .rm-container-child table .row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 16px;
+
+}
+.rm-container .rm-container-child table .row td {
+    font-weight: 500;
+}
+.rm-container table .row input {
+    max-width: 135px;
+    min-width: 0;
+    padding: 4px 8px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    outline: none;
+    font-size: 15px;
+}
+
+.material-specification {
+    display: flex;
+    padding: 6px 16px;
+}
+.table-one {
+    width: 33.3%;
+}
+.table-one input,
+.table-two input,
+.table-three input
+{
+    max-width: 60%;
+    border: 1px solid #000;
+    outline: none;
+    font-size: 15px;
+    padding: 5px 0px 5px 10px;
+}
+.design {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#PreDry,
+#shot,
+#yes,
+#runner,
+#temp,
+#comp 
+{
+    border-bottom: none;
+}
+
+#PreDry,
+#yes,
+#temp
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+#color,
+#mb,
+#additive
+{
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+
+.table-two {
+    width: 33.3%;
+}
+.table-three {
+    width: 33.3%;
+}
+
+/* Temperature Container start */
+
+.temp-container {
+    border-bottom: 1px solid #000;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.barrel-temp h4,
+.mould-temp h4,
+.temp-heading h4{
+    text-decoration: underline;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.temp-container-child {
+    width: 50%;
+    padding: 6px 16px;
+    display: flex;
+}
+
+.temperature {
+    display: flex;
+}
+
+.barrel-temp-design {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.barrel-temp-design input,
+.hotrunner-zone input
+{
+    max-width: 50%;
+    border: 1px solid #000;
+    outline: none;
+    font-size: 15px;
+    padding: 5px 0px 5px 10px;
+    margin-left: 10px;
+}
+
+.barrel-temp,
+.mould-temp {
+    width: 50%;
+}
+
+#nozzle,
+#zone1,
+#zone2,
+#zone3,
+#cavity,
+#core,
+#zone-one,
+#zone-two,
+#zone-three,
+#zone-four,
+#zone-six,
+#zone-seven,
+#zone-eight,
+#zone-nine 
+{
+    border-bottom: none;
+}
+
+#nozzle,
+#cavity,
+#zone-one,
+#zone-six 
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+#zone4,
+#slider,
+#zone-five,
+#zone-ten
+{
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}   
+
+.hotrunner-temp {
+    width: 50%;
+    padding: 6px 16px 4px 4px;
+}
+.temp-heading h4 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.hot-runner {
+    display: flex; 
+}
+
+.temp-container label {
+    font-weight: 600;
+    font-size: 12px;
+}
+.hot-runner-box,
+.hot-runner-box-two {
+    width: 50%;
+}
+
+.hotrunner-zone {
+    display: flex;
+    justify-content: end; 
+    align-items: center;
+}
+
+/* Injectiom container */
+
+.inj-hld-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 16px;
+}
+
+.inj-container {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.inj-container .heading, 
+.hld-container .heading {
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+}
+.inj-container .heading h4, 
+.hld-container .heading h4 {
+    text-decoration: underline;
+}
+
+.injection-profile,
+.hold-profile
+ {
+    display: flex;
+    margin-top: 6px;
+}
+
+.inj-container .value, 
+.hld-container .value
+ {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.inj-container .value label,
+.hld-container .value label
+{
+    font-size: 10px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+}
+.inj-container .value input,
+.hld-container .value input
+{
+    width: 100%;
+    border: 1px solid #000;
+    outline: none;
+    font-size: 15px;
+    padding: 2px 0px 2px 0px;
+    text-align: center;
+}
+.hld-container {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+#pressure,
+#speed,
+#position,
+#time,
+#hld-pressure,
+#hld-speed
+{
+    border-bottom: none;
+    border-right: none;
+}
+#pressure2,
+#pressure3,
+#speed2,
+#speed3,
+#position2,
+#position3,
+#time2,
+#time3,
+#hld-pressure2,
+#hld-pressure3,
+#hld-speed2,
+#hld-speed3
+{
+    border-right: none;
+}
+#hld-time,
+#pressure2,
+#speed2,
+#position2,
+#time2,
+#hld-pressure2,
+#hld-speed2,
+#hld-time2
+{
+    border-bottom: none;
+}
+ #pressure {
+    border-top-left-radius: 4px;
+ }
+ #pressure3 {
+    border-bottom-left-radius: 4px;
+ }
+ #hld-time {
+    border-top-right-radius: 4px;
+ }
+ #hld-time3 {
+    border-bottom-right-radius: 4px;
+ }
+
+/* stroke-decompression */
+
+
+.stroke-decompression {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.peak-pressure {
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    padding: 2px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.peak-pressure input {
+    width: 83%;
+    padding: 2px 10px;
+    border-radius: 4px;
+    border: 0px solid #000;
+    outline: none;
+    font-size: 15px;
+}
+
+.str-decom-container {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #000;
+    padding: 6px 0;
+}
+
+.stroke {
+    width: 50%;
+}
+.stroke h4,
+.decompression h4
+{
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+.decompression {
+    width: 50%;
+}
+
+.stroke-container,
+.decom-container
+ {
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 16px 0 16px;
+}
+
+.inner-stroke-container,
+.inner-decom-container
+
+{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+.inner-stroke-container label,
+.inner-decom-container label,
+.inner-time-container label,
+.inner-time-container-two label
+{
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stroke-input,
+.decom-input,
+.time-input
+ {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+#shot-size,
+#switch-over,
+#suck-back,
+#back-pressure,
+#cooling-time,
+#cycle-time,
+#injection-time,
+#open-time,
+#close-time,
+#demould {
+    border-bottom: none;
+}
+
+#shot-size,
+#cooling-time,
+#suck-back,
+#open-time
+{
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+}
+#melt-cushion,
+#screw-speed,
+#dosing,
+#ejection
+{
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.stroke-input input,
+.decom-input input,
+.time-input input
+{
+    width: 100%;
+    display: block;
+    padding: 4px 10px;
+    border: 1px solid #000;
+    outline: none;
+    font-size: 15px;
+}
+
+.decom-container span {
+    border: 1px solid #000;
+    margin:0 4px 0 4px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Times container */
+
+.times-container {
+    width: 100%;
+    padding-bottom: 6px;
+}
+
+.times-container .heading{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #000;
+    margin: 4px 0;
+}
+.times-container .heading h3{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.time-container-box {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 16px;
+    border-bottom: 1px solid #000;
+}
+.inner-time-container, 
+.inner-time-container-two{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 4px;
+}
+.time-container, .time-container-two {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* remarks-container */
+
+.remarks-container {
+    width: 100%;
+    padding: 4px 16px;
+}
+.remarks {
+    margin-bottom: 4px;
+}
+.remarks label {
+    font-size: 13px;
+    font-weight: 600;
+}
+.remarks input {
+    width: 100%;
+    height: 40px;
+    padding: 4px 10px;
+    outline: none;
+    overflow: hidden;
+    border: 0px solid #000;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.appoval {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 0px 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.appoval input {
+    font-size: 15px;
+    max-width: 67%;
+    padding: 4px 10px;
+    outline: none;
+    border: 0px solid #000;
+    border-radius: 4px;
+}
+
+.download button{
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    background-color: green;
+    font-size: medium;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Responsive Design */
+
+/*
+@media (min-width: 200px) and (max-width: 640px){
+  .name-container {
+        display: block;
+    }
+  .name-container .part-name, .name-container .machine {
+        width: 100%;
+        border-right: none;
+    }
+
+    .rm-name input{
+    width: 100%;
+    margin-left: 0px;
+    }
+
+    .design label {
+        min-width: 0px;
+    }
+    .design {
+        flex-direction: column;
+    }
+       
+    .table-one input, .table-two input, .table-three input {
+    max-width: 90%;
+    }
+    #PreDry,
+    #shot,
+    #yes,
+    #runner,
+    #temp,
+    #comp 
+    {
+        border-bottom: 1px solid #000;
+        border-radius: 4px;
+    }
+    
+    #color,#mb, #additive
+    {
+        border-radius: 4px;
+
+    }
+
+    .temperature {
+        display: block;
+    }
+    
+    .temp-container-child {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    }
+    
+    .barrel-temp-design input, .hotrunner-zone input {
+        max-width: 65%;
+    }
+
+    .hotrunner-temp {
+        width: 100%;
+    }
+
+    .inj-container .value label, .hld-container .value label {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+    .peak-pressure input {
+        max-width: 50%;
+    }
+
+    .str-decom-container {
+        flex-direction: column;
+    }
+
+    .stroke, 
+    .decompression {
+        width: 100%;
+    }
+    
+    .inner-time-container {
+        flex-direction: column;
+    }
+    .stroke-container, .decom-container {
+        padding: 4px 16px;
+    }
+
+    .time-container-box {
+        flex-direction: column;
+    }
+    .time-container, .time-container-two {
+        margin: 6px 0;
+    }
+
+}
+    */
