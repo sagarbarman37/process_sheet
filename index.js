@@ -29,6 +29,8 @@ btn.addEventListener("click", (e) => {
         }
     };
 
-    //e.preventDefault()
+    e.preventDefault()
     html2pdf().set(opt).from(element).save();
+
+    location.reload();
 });
